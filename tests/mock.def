@@ -1,0 +1,17 @@
+LIBRARY UE4SS.dll
+EXPORTS
+  "?ProcessEvent@UObject@Unreal@RC@@QEAAXPEAVUFunction@23@PEAX@Z" = m_pe
+  "?StaticFindObjectByPath@FUObjectHashTables@Unreal@RC@@SAPEAVUObject@23@PEAVUClass@23@PEB_W_N2@Z" = m_find
+  "?FindFirstOf@UObjectGlobals@Unreal@RC@@YAPEAVUObject@23@PEB_W@Z" = m_first
+  "?GetFunctionByNameInChain@UObject@Unreal@RC@@QEAAPEAVUFunction@23@PEB_W@Z" = m_fn
+  "?GetValuePtrByPropertyNameInChain@UObject@Unreal@RC@@QEAAPEAXPEB_W@Z" = m_val
+  "?GetParmsSize@UFunction@Unreal@RC@@QEAAAEAGXZ" = m_size
+  "?SetRootSet@UObject@Unreal@RC@@QEAAXXZ" = m_root
+  "?ClearRootSet@UObject@Unreal@RC@@QEAAXXZ" = m_unroot
+  "?Free@FMemory@Unreal@RC@@SAXPEAX@Z" = m_free
+  "?IsProcessEventAvailable@UE4SSRuntime@RC@@SA_NXZ" = m_avail
+  mock_set
+  mock_step
+  mock_get
+  mock_problem
+  mock_shot

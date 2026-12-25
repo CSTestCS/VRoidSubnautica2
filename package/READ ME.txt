@@ -1,0 +1,39 @@
+VROID AVATAR FOR SUBNAUTICA 2  (version 1.0.0)
+
+INSTALL
+ 1. Close the game.
+ 2. In Steam, right-click Subnautica 2 > Manage > Browse local files.
+ 3. Open this zip and drag everything in it into the folder that opened.
+    If Windows asks, choose to merge folders and replace files.
+ 4. Start the game from Steam. A "VRoid Avatar" window opens the first time.
+ 5. Click "Add avatar..." and pick your .vrm file. Load your save.
+
+ Your .vrm comes from VRoid Studio: open your character, then Export > Export as VRM.
+ Both VRM 0.0 and VRM 1.0 work.
+
+USE
+ F8 opens the window again at any time. Changes apply straight away.
+ Each texture on your avatar has a material list next to it: cotton, silk, denim, wool,
+ leather, neoprene and so on. The mod guesses a sensible one to begin with.
+ "Use my avatar" switches between your avatar and the normal character.
+
+GOOD TO KNOW
+ - Sheerness shows on sleeves and lower legs. Chest, hips and thighs always stay opaque.
+   Dark cloth hides more than light cloth, as it does in real life.
+ - Only you see your avatar. Other players in co-op see your normal character.
+ - If you already use UE4SS mods, use the "mod only" download instead, so your own UE4SS
+   settings are kept.
+ - An old UE4SS install may have a folder called UE4SS_Signatures. Delete that folder.
+ - The mod's DLL is not signed, so an antivirus program may ask about it.
+
+IF SOMETHING GOES WRONG
+ The mod puts the normal character back if it hits a problem. Details are in
+   Subnautica2\Binaries\Win64\ue4ss\Mods\VRoidAvatar\VRoidAvatar.log
+ No window and no VRoidAvatar.log? Look at Subnautica2\Binaries\Win64\ue4ss\UE4SS.log.
+ A big game update can break mods until UE4SS is updated.
+
+ If the game looks slow, set Smoothness to 30 and Texture detail to Low in the F8 window.
+
+REMOVE
+ Delete the folder Subnautica2\Binaries\Win64\ue4ss\Mods\VRoidAvatar.
+ To remove UE4SS as well, delete dwmapi.dll and the ue4ss folder in Win64.
